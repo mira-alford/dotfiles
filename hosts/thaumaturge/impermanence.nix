@@ -53,6 +53,7 @@
 
   # fileSystems."/persistent".neededForBoot = true;
   fileSystems."/nix".neededForBoot = true;
+  fileSystems."/home".neededForBoot = true;
 
   boot.initrd.postResumeCommands = lib.mkAfter ''
     mkdir -p /btrfs_tmp

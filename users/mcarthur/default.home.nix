@@ -72,7 +72,7 @@
 
     # jetbrains.rust-rover
 
-    zotero_7
+    zotero
 
     evince
     xorg.xhost

@@ -15,9 +15,13 @@
   freetype,
   zlib,
   libGL,
-  xorg,
   libxcb,
   common-updater-scripts,
+  libSM,
+  libXext,
+  libXtst,
+  libX11,
+  libXrender,
 }:
 
 stdenv.mkDerivation rec {
@@ -40,11 +44,11 @@ stdenv.mkDerivation rec {
     glib
     freetype
     makeWrapper
-    xorg.libSM
-    xorg.libXext
-    xorg.libXtst
-    xorg.libX11
-    xorg.libXrender
+    libSM
+    libXext
+    libXtst
+    libX11
+    libXrender
     autoPatchelfHook
   ];
 

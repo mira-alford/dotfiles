@@ -68,7 +68,8 @@
         extraPkgs =
           pkgs:
           (builtins.attrValues {
-            inherit (pkgs.xorg)
+            # formerly pkgs.xorg:
+            inherit (pkgs)
               libXcursor
               libXi
               libXinerama
