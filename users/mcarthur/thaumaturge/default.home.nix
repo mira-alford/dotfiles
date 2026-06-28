@@ -28,5 +28,7 @@
     prismlauncher
 
     osu-lazer-bin
+
+    cameractrls-gtk4
   ];
 }

@@ -48,7 +48,7 @@
         # ls = "eza";
         cat = "bat";
         # grep = "rga";
-        find = "fd";
+        # find = "fd";
         diff = "delta";
         du = "dust";
         calc = "kalker";

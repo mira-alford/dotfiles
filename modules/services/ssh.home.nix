@@ -50,6 +50,16 @@
         hostname = "rangpur";
         proxyJump = "moss";
       };
+      trains = {
+        host = "trains";
+        user = "mira";
+        hostname = "victor-learn.bnr.la";
+      };
+      trains-internal = {
+        host = "trains-internal";
+        user = "mira";
+        hostname = "mineral-secure.bnr.la";
+      };
     };
   };
 }

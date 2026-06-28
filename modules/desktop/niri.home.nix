@@ -18,7 +18,11 @@
     "${self}/modules/programs/kitty.home.nix"
     "${self}/modules/services/xdg-mime.home.nix"
     "${self}/modules/services/mako.home.nix"
+    # inputs.noctalia.homeModules.default
   ];
+
+  # programs.noctalia-shell.enable = true;
+
   services.swww.enable = true;
   nixpkgs.overlays = [ inputs.niri.overlays.niri ];
   programs.niri.package = pkgs.niri-unstable;
@@ -38,12 +42,12 @@
       { command = [ "${pkgs.xwayland-satellite}/bin/xwayland-satellite" ]; }
       { command = [ "${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1" ]; }
       { command = [ "${pkgs.hypridle}/bin/hypridle" ]; }
-      # { command = [ "${pkgs.hyprlock}/bin/hyprlock" ]; }
       {
         command = [
           "swww-daemon"
         ];
       }
+      { command = [ "${pkgs.hyprlock}/bin/hyprlock" ]; }
     ];
 
     input = {
@@ -55,6 +59,27 @@
     outputs."HDMI-A-1".variable-refresh-rate = true;
     outputs."eDP-1".scale = 1.2;
     outputs."eDP-1".variable-refresh-rate = true;
+    outputs."DP-3".mode.height = 2160;
+    outputs."DP-3".mode.width = 3840;
+    outputs."DP-3".mode.refresh = 120.000;
+
+    # outputs."Dell Inc. DELL U3225QE 5TD4834" = {
+    outputs."DP-4" = {
+      mode.width = 3840;
+      mode.height = 2160;
+      mode.refresh = 120.000;
+      position.x = 0;
+      position.y = 0;
+    };
+
+    outputs."BOE 0x0BC9 Unknown" = {
+      scale = 1.2;
+      mode.width = 2560;
+      mode.height = 1600;
+      mode.refresh = 165.000;
+      position.x = 0;
+      position.y = 1729;
+    };
 
     environment = {
       QT_QPA_PLATFORM = "wayland";
