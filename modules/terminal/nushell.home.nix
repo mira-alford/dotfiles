@@ -239,15 +239,15 @@ in
 
     bash = {
       enable = true;
-      bashrcExtra = ''
-        eval "\$(starship init bash)"
-      '';
+      # bashrcExtra = ''
+      #   eval "\$(starship init bash)"
+      # '';
     };
 
     zsh = {
-      initExtra = ''
-        eval "$(starship init zsh)"
-      '';
+      # initExtra = ''
+      #   eval "$(starship init zsh)"
+      # '';
     };
 
     direnv.enableNushellIntegration = true;
