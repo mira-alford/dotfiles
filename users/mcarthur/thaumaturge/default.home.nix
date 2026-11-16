@@ -30,5 +30,10 @@
     osu-lazer-bin
 
     cameractrls-gtk4
+
+    python314Packages.python-lsp-server
+    python314Packages.ruff
+    python314Packages.ty
+    python314
   ];
 }

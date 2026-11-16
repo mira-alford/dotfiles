@@ -59,7 +59,7 @@
         ClearURLs.enable = true;
         disableCallIdle.enable = true;
         favoriteEmojiFirst.enable = true;
-        favoriteGifSearch.enable = true;
+        # favoriteGifSearch.enable = true;
         fixSpotifyEmbeds.enable = true;
         fixYoutubeEmbeds.enable = true;
         noF1.enable = true;

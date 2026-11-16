@@ -10,31 +10,31 @@
 }:
 let
   # Based on https://github.com/xero/dotfiles/
-  base16Yaml =
-    with (import "${self}/modules/themes/${userSettings.theme}.nix").base16;
-    pkgs.writeText "eva.yaml" ''
-      # Base16 EVA Refined Theme
-      scheme: "${scheme}"
-      author: "${author}" Based on EVA color scheme"
-      base00: "${base00}" # ------- Background
-      base01: "${base01}" #  -----  Light Background
-      base02: "${base02}" #   ---   Selection Background
-      base03: "${base03}" #    -    Comments, Invisibles
-      base04: "${base04}" #    +    Dark Foreground
-      base05: "${base05}" #   +++   Default Foreground
-      base06: "${base06}" #  +++++  Light Foreground
-      base07: "${base07}" # +++++++ Light Background
-      base08: "${base08}" # Red
-      base09: "${base09}" # Orange
-      base0A: "${base0A}" # Yellow
-      base0B: "${base0B}" # Green
-      base0C: "${base0C}" # Cyan
-      base0D: "${base0D}" # Blue
-      base0E: "${base0E}" # Magenta
-      base0F: "${base0F}" # Brown
-    '';
+  # base16Yaml =
+  #   with (import "${self}/modules/themes/${userSettings.theme}.nix").base16;
+  #   pkgs.writeText "eva.yaml" ''
+  #     # Base16 EVA Refined Theme
+  #     scheme: "${scheme}"
+  #     author: "${author}" Based on EVA color scheme"
+  #     base00: "${base00}" # ------- Background
+  #     base01: "${base01}" #  -----  Light Background
+  #     base02: "${base02}" #   ---   Selection Background
+  #     base03: "${base03}" #    -    Comments, Invisibles
+  #     base04: "${base04}" #    +    Dark Foreground
+  #     base05: "${base05}" #   +++   Default Foreground
+  #     base06: "${base06}" #  +++++  Light Foreground
+  #     base07: "${base07}" # +++++++ Light Background
+  #     base08: "${base08}" # Red
+  #     base09: "${base09}" # Orange
+  #     base0A: "${base0A}" # Yellow
+  #     base0B: "${base0B}" # Green
+  #     base0C: "${base0C}" # Cyan
+  #     base0D: "${base0D}" # Blue
+  #     base0E: "${base0E}" # Magenta
+  #     base0F: "${base0F}" # Brown
+  #   '';
 
-  nh = "${pkgs.nh}/bin/nh";
+  # nh = "${pkgs.nh}/bin/nh";
   palette =
     with config.lib.stylix.colors;
     pkgs.writeScriptBin "palette" ''
@@ -69,7 +69,7 @@ let
 in
 {
   imports = [ inputs.stylix.homeModules.stylix ];
-  home.packages = with pkgs; [ palette ];
+  # home.packages = [ palette ];
 
   stylix = {
     enable = true;
@@ -77,13 +77,14 @@ in
     targets.hyprland.enable = false;
     targets.spicetify.enable = false;
     targets.hyprlock.enable = false;
+    # base16Scheme = "${yummyYaml}";
     base16Scheme = "${pkgs.base16-schemes}/share/themes/dracula.yaml";
-    # base16Scheme = "${pkgs.base16-schemes}/share/themes/tokyo-night-dark.yaml";
+    # base16Scheme = "${inputs.tt-schemes}/base16/nord.yaml";
     # base16Scheme = "${pkgs.base16-schemes}/share/themes/catppuccin-macchiato.yaml";
     # base16Scheme = "${base16Yaml}";
     # base16Scheme = "${pkgs.base16-schemes}/share/themes/everforest.yaml";
     # base16Scheme = "${pkgs.base16-schemes}/share/themes/catppuccin-mocha.yaml";
-    image = "${self}/assets/wallpapers/PhantomThieves-Ultrawide.png";
+    # image = "${self}/assets/wallpapers/PhantomThieves-Ultrawide.png";
     # cursor.name = "Breeze-gtk";
     # cursor.package = pkgs.breeze-gtk;
     cursor = {

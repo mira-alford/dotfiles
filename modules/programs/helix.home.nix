@@ -13,7 +13,7 @@ with config.lib.stylix.colors;
   programs.helix = {
     enable = true;
     settings = {
-      # theme = lib.mkForce "eva";
+      theme = lib.mkForce "dracula";
       editor.undercurl = true;
       editor.true-color = true;
       editor.lsp.display-inlay-hints = true;
@@ -49,7 +49,6 @@ with config.lib.stylix.colors;
           "ruff"
           "ty"
           "pylsp"
-          # "jedi"
         ];
       }
       {

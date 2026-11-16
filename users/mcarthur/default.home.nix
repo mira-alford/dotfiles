@@ -29,7 +29,7 @@
     devenv
     zed-editor
 
-    ytmdesktop
+    # ytmdesktop
 
     just
 
