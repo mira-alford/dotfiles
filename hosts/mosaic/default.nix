@@ -9,16 +9,12 @@
     ./hardware.nix
     "${self}/modules/bootloader/systemd.nix"
     "${self}/modules/services/pipewire.nix"
-    "${self}/modules/services/peerix.nix"
     "${self}/modules/services/gnome-keyring.nix"
     "${self}/modules/services/bluetooth.nix"
     "${self}/modules/services/virtualisation.nix"
     "${self}/modules/services/avahi.nix"
-    "${self}/modules/services/ratbag.nix"
-    # "${self}/modules/services/cachix.nix"
     "${self}/modules/programs/caching.nix"
     "${self}/modules/services/printing.nix"
-    # "${self}/modules/services/openconnect-sso.nix"
     "${self}/modules/services/docker.nix"
   ];
 
