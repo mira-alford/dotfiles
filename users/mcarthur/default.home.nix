@@ -26,62 +26,34 @@
   };
 
   home.packages = with pkgs; [
-    devenv
     zed-editor
-
-    # ytmdesktop
 
     just
 
     uv
-    # ty
-    # ruff
-    # python313Packages.python-lsp-server
-    # python313Packages.jedi-language-server
 
     # Terminal
-    btop-rocm # Resource Management
-    ranger # File management
-    unzip # Unzipper
+    btop-rocm
 
     zed-editor
 
     # Video/Audio
     feh # Image Viewer
     mpv # Media Player
-    pavucontrol # Audio Control
-    easyeffects
     vlc # Media Player
-
-    inputs.zen-browser.packages."${systemSettings.system}".default
+    pavucontrol # Audio Control
 
     # Apps
     appimage-run
-    # protonmail-desktop
-    # protonmail-bridge
-    # protonmail-bridge-gui
 
     # comma
     comma
-    # Dungeondraft/Wonderdraft (requires the .zip from humble bundle in the module directory)
-    #(callPackage ../../modules/editors/wonderdraft/wonderdraft.nix {})
-    #(callPackage ../../modules/editors/dungeondraft/dungeondraft.nix {})
 
     # git
     gh
     git-lfs
-    jujutsu
-
-    # jetbrains.rust-rover
 
     zotero
-
-    evince
-    xorg.xhost
-
-    materia-kde-theme
-    sway-contrib.grimshot
-    satty
 
     # image editors
     gimp
@@ -93,33 +65,14 @@
     # Obsidian!
     obsidian
 
-    # keyring stuff
-    # TODO is this necessary?
-    # gnome-keyring
-    # libsecret
-    # libgnome-keyring
-
-    # Work Comms
     slack
     zoom-us
-
-    # Office
-    onlyoffice-desktopeditors
-
-    # texlive
-    # texlive.combined.scheme-full
-
-    # Pomodoro!!!
-    pomodoro-gtk
+    libreoffice
 
     anki-bin
     nautilus
     usbutils
     xorg.libXxf86vm
-    nautilus-open-any-terminal
-    dnsmasq
-    # wineWowPackages.stable
-    # winetricks
     polkit
     qsynth
     radeontop

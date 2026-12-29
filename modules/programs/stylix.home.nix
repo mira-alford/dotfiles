@@ -12,6 +12,7 @@
     targets.hyprland.enable = false;
     targets.spicetify.enable = false;
     targets.hyprlock.enable = false;
+    targets.vesktop.enable = false;
     base16Scheme = "${pkgs.base16-schemes}/share/themes/dracula.yaml";
     cursor = {
       package = pkgs.bibata-cursors;

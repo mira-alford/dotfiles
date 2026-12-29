@@ -11,7 +11,6 @@ let
   # switch-home = import ./switch-home.nix { inherit pkgs; };
   nix-path = systemSettings.nixPath;
   switch = import ./switch.nix { inherit pkgs nix-path; };
-  uqvpn = import ./uqvpn.nix { inherit pkgs; };
 in
 {
   environment.systemPackages = [
@@ -19,6 +18,5 @@ in
     # switch-home
     # pkgs.nh
     switch
-    uqvpn
   ];
 }

@@ -15,7 +15,7 @@
       configFile.source = "${self}/assets/dotfiles/nu/config.nu";
       extraConfig = ''
         use ~/.cache/starship/init.nu
-        alias rn = ${pkgs.ranger}/bin/ranger
+        # alias rn = ${pkgs.ranger}/bin/ranger
         cd $env.HOME
       '';
     };

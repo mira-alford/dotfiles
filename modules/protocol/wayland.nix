@@ -22,7 +22,7 @@
       swappy
       wl-clipboard
       wlr-randr
-      swww
+      awww
       # qt6.full
       xwayland
       xdg-utils

@@ -39,12 +39,12 @@ in
     #   # sidebarConfig = true;
     # };
 
-    enabledExtensions = with spicePkgs.extensions; [
-      shuffle
-      popupLyrics
-      betterGenres
-    ];
-    enabledCustomApps = with spicePkgs.apps; [ newReleases ];
+    # enabledExtensions = with spicePkgs.extensions; [
+    # shuffle
+    # popupLyrics
+    # betterGenres
+    # ];
+    # enabledCustomApps = with spicePkgs.apps; [ newReleases ];
 
     # official dracula:
     # theme = spicePkgs.themes.Dracula;

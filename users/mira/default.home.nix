@@ -26,13 +26,9 @@
   };
 
   home.packages = with pkgs; [
-    devenv
     zed-editor
 
-    ytmdesktop
-
     just
-    make
 
     uv
 

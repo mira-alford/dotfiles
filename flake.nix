@@ -2,7 +2,8 @@
   description = "Magical NixOS/Home-Manager Configuration";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs?rev=58528b66f0a6d8776c77167abafbccd6d0fa147c"; # Nix Packages
+    # nixpkgs.url = "github:nixos/nixpkgs?rev=58528b66f0a6d8776c77167abafbccd6d0fa147c"; # Nix Packages
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     nix-formatter-pack.url = "github:Gerschtli/nix-formatter-pack";
     impermanence.url = "github:nix-community/impermanence";
     nix-index-database.url = "github:Mic92/nix-index-database";
@@ -42,7 +43,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     lan-mouse.url = "github:feschber/lan-mouse";
-    niri.url = "github:sodiboo/niri-flake";
+    # niri.url = "github:sodiboo/niri-flake"; # Disabled until bugeats fix gets merge
+    niri.url = "github:bugeats/niri-flake";
     commonix.url = "github:mcarthur-alford/commonix";
     nixcord.url = "github:kaylorben/nixcord";
     zen-browser.url = "github:MarceColl/zen-browser-flake";

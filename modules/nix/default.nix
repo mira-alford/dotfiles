@@ -25,7 +25,7 @@
 
     registry.devtemplates = {
       to = {
-        owner = "McArthur-Alford";
+        owner = "Mira-Alford";
         repo = "nix-templates";
         type = "github";
       };

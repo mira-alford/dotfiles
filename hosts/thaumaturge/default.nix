@@ -102,7 +102,7 @@
       ipafont
       kochi-substitute
       source-code-pro
-      ttf_bitstream_vera
+      ttf-bitstream-vera
     ];
 
     fontconfig.defaultFonts = {

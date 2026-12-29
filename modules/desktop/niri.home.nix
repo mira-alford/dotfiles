@@ -18,7 +18,7 @@
     "${self}/modules/services/mako.home.nix"
   ];
 
-  services.swww.enable = true;
+  services.awww.enable = true;
   nixpkgs.overlays = [ inputs.niri.overlays.niri ];
   programs.niri.package = pkgs.niri-unstable;
   programs.niri.enable = true;
@@ -39,7 +39,7 @@
       { command = [ "${pkgs.hypridle}/bin/hypridle" ]; }
       {
         command = [
-          "swww-daemon"
+          "awww-daemon"
         ];
       }
       { command = [ "${pkgs.hyprlock}/bin/hyprlock" ]; }
