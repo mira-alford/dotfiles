@@ -13,7 +13,7 @@
     "${self}/modules/programs/zathura.home.nix"
     "${self}/modules/programs/vencord.home.nix"
     "${self}/modules/programs/nixcord.home.nix"
-    "${self}/modules/terminal/alucard.home.nix"
+    "${self}/modules/terminal/terminal.home.nix"
   ];
 
   programs.obs-studio = {

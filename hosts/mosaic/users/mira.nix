@@ -2,7 +2,7 @@
 {
   users.groups.usb = { };
   users.users."mira" = {
-    shell = pkgs.nushell; # cannot be set in home manager! very sad
+    shell = pkgs.bash; # cannot be set in home manager! very sad
     isNormalUser = true;
     description = "mira";
     initialPassword = "password";

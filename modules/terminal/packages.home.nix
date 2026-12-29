@@ -1,6 +1,10 @@
 { pkgs, ... }:
 {
   programs = {
+    carapace = {
+      enable = true;
+      enableNushellIntegration = true;
+    };
     lazygit = {
       enable = true;
     };
@@ -29,11 +33,14 @@
     fzf = {
       enable = true;
     };
-    eza = {
+    ranger = {
       enable = true;
-      # enableNushellIntegration = true;
-      icons = true;
     };
+    # eza = {
+    #   enable = true;
+    #   # enableNushellIntegration = true;
+    #   icons = true;
+    # };
     tmux = {
       enable = true;
       tmuxinator.enable = true;

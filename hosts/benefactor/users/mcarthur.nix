@@ -2,7 +2,7 @@
 {
   users.groups.usb = { };
   users.users."mcarthur" = {
-    shell = pkgs.nushell; # cannot be set in home manager! very sad
+    shell = pkgs.bash; # cannot be set in home manager! very sad
     isNormalUser = true;
     description = "mcarthur";
     extraGroups = [

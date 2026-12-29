@@ -11,6 +11,8 @@
         size = lib.mkForce 14;
       };
       settings = {
+        shell = "zsh";
+        enable_audio_bell = false;
         background_opacity = lib.mkForce "0.95";
         background_blur = lib.mkForce "1";
         confirm_os_window_close = 0;

@@ -51,13 +51,6 @@ with config.lib.stylix.colors;
           "pylsp"
         ];
       }
-      # {
-      #   name = "nushell";
-      #   auto-format = true;
-      #   formatter.command = "nufmt";
-      #   scope = "source.nu";
-      #   file-types = [ "nu" ];
-      # }
       {
         name = "typst";
         auto-format = true;
@@ -106,11 +99,6 @@ with config.lib.stylix.colors;
     };
 
     themes = {
-      alucard = {
-        inherits = "stylix";
-        ui.background = "{}";
-        ui.virtual.inlay-hint.fg = "cyan";
-      };
       eva = rec {
         palette = {
           purple_primary = "#875FAF";
