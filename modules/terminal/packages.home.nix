@@ -86,6 +86,9 @@
     powerline-symbols
     nerd-fonts.symbols-only
     nerd-fonts.fira-code
+    fira-sans
+    quattrocento
+    quattrocento-sans
     nerd-fonts.droid-sans-mono
   ];
 }

@@ -42,10 +42,6 @@
     helix.url = "github:helix-editor/helix/2cadec0";
     ags.url = "github:Aylur/ags";
     base16.url = "github:SenchoPens/base16.nix";
-    tt-schemes = {
-      url = "github:tinted-theming/schemes";
-      flake = false;
-    };
     # base16-helix.url = "github:McArthur-Alford/base16-helix";
     # base16-helix.flake = false;
     # stylix.url = "github:danth/stylix/ed91a20c84a80a525780dcb5ea3387dddf6cd2de";

@@ -15,7 +15,7 @@
     "${self}/modules/services/virtualisation.nix"
     "${self}/modules/services/avahi.nix"
     "${self}/modules/services/ratbag.nix"
-    "${self}/modules/services/cachix.nix"
+    # "${self}/modules/services/cachix.nix"
     "${self}/modules/programs/caching.nix"
     "${self}/modules/services/printing.nix"
     # "${self}/modules/services/openconnect-sso.nix"
@@ -34,7 +34,10 @@
   services.automatic-timezoned.enable = true;
 
   networking = {
-    networkmanager.enable = true;
+    networkmanager = {
+      enable = true;
+      plugins = [ pkgs.networkmanager-openvpn ];
+    };
     firewall = {
       enable = true;
       allowedTCPPorts = [
@@ -65,6 +68,7 @@
       kochi-substitute
       source-code-pro
       ttf_bitstream_vera
+      eduvpn-client
     ];
 
     fontconfig.defaultFonts = {

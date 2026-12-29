@@ -51,6 +51,13 @@ with config.lib.stylix.colors;
           "pylsp"
         ];
       }
+      # {
+      #   name = "nushell";
+      #   auto-format = true;
+      #   formatter.command = "nufmt";
+      #   scope = "source.nu";
+      #   file-types = [ "nu" ];
+      # }
       {
         name = "typst";
         auto-format = true;

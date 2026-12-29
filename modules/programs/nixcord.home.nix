@@ -56,7 +56,6 @@
         alwaysAnimate.enable = true;
         betterSettings.enable = true;
         betterUploadButton.enable = true;
-        ClearURLs.enable = true;
         disableCallIdle.enable = true;
         favoriteEmojiFirst.enable = true;
         # favoriteGifSearch.enable = true;
@@ -67,7 +66,6 @@
         noOnboardingDelay.enable = true;
         noProfileThemes.enable = true;
         # noRPC.enable = false;
-        OnePingPerDM.enable = true;
         plainFolderIcon.enable = true;
         stickerPaste.enable = true;
         voiceChatDoubleClick.enable = true;
