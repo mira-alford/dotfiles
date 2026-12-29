@@ -7,6 +7,7 @@
     zoxide = {
       enable = true;
       enableNushellIntegration = true;
+      enableZshIntegration = true;
     };
     bat = {
       enable = true;
@@ -70,14 +71,12 @@
     (ripgrep-all.overrideAttrs (_old: {
       doInstallCheck = false;
     }))
-    procs
     dust
     delta
-    kalker
-    tldr
     sshs
     rm-improved
     figlet
+    tree
 
     meslo-lgs-nf
     dejavu_fonts

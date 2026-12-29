@@ -46,7 +46,7 @@
       };
       shellAliases = {
         # ls = "eza";
-        cat = "bat";
+        # cat = "bat";
         # grep = "rga";
         # find = "fd";
         diff = "delta";

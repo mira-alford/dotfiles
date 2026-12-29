@@ -33,7 +33,6 @@
 #     ${pkgs.coreutils-full}/bin/echo "ERROR! No nix-config found in /etc/nixos"
 #   fi
 # ''
-
 { pkgs, nix-path }:
 let
   nh = "${pkgs.nh}/bin/nh";
